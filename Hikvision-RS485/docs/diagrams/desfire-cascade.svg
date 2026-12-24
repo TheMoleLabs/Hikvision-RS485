@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 370" role="img" aria-labelledby="t d">
+<title id="t">DESFire cascade discrepancy and corrected report</title><desc id="d">Seven UID bytes extracted from two cascades; older firmware includes metadata and truncates final two.</desc>
+<style>text{font-family:system-ui,sans-serif;fill:#162232;font-size:16px}.bg{fill:#f8fafc}.uid{fill:#dcecff;stroke:#174b83}.meta{fill:#fee7ba;stroke:#9a5c12}.bad{fill:#fde3e3;stroke:#a32b36}.head{font-size:22px;font-weight:bold}@media(prefers-color-scheme:dark){text{fill:#e8eef6}.bg{fill:#172230}.uid{fill:#203d62;stroke:#78b7ff}.meta{fill:#55401c;stroke:#f7c76a}.bad{fill:#592e34;stroke:#ff9aa4}}</style>
+<rect class="bg" width="900" height="370" rx="12"/>
+<text class="head" x="28" y="34">Seven-byte UID — illustrative byte order</text>
+<text x="28" y="72">Cascade 1</text><text x="468" y="72">Cascade 2</text>
+<g transform="translate(28 88)">
+<rect class="meta" width="74" height="40" rx="5"/><text x="37" y="25" text-anchor="middle">88</text>
+<rect class="uid" x="80" width="74" height="40" rx="5"/><text x="117" y="25" text-anchor="middle">U0</text>
+<rect class="uid" x="160" width="74" height="40" rx="5"/><text x="197" y="25" text-anchor="middle">U1</text>
+<rect class="uid" x="240" width="74" height="40" rx="5"/><text x="277" y="25" text-anchor="middle">U2</text>
+<rect class="meta" x="320" width="74" height="40" rx="5"/><text x="357" y="25" text-anchor="middle">BCC1</text>
+<rect class="uid" x="440" width="74" height="40" rx="5"/><text x="477" y="25" text-anchor="middle">U3</text>
+<rect class="uid" x="520" width="74" height="40" rx="5"/><text x="557" y="25" text-anchor="middle">U4</text>
+<rect class="uid" x="600" width="74" height="40" rx="5"/><text x="637" y="25" text-anchor="middle">U5</text>
+<rect class="uid" x="680" width="74" height="40" rx="5"/><text x="717" y="25" text-anchor="middle">U6</text>
+<rect class="meta" x="760" width="74" height="40" rx="5"/><text x="797" y="25" text-anchor="middle">BCC2</text>
+</g>
+<text x="28" y="170">V2.1.0 observed pattern after reversing report: metadata retained, U5/U6 missing</text>
+<rect class="bad" x="28" y="184" width="700" height="48" rx="6"/><text x="48" y="214">88     U0     U1     U2     BCC1     U3     U4</text>
+<text x="28" y="271">V2.1.1 observed matching report after reversal: seven UID bytes</text>
+<rect class="uid" x="28" y="285" width="700" height="48" rx="6"/><text x="48" y="315">U0      U1      U2      U3      U4      U5      U6</text>
+<text x="28" y="354" font-size="13">Two test cards; checksum relationship exact. Native card UID not independently verified.</text>
+</svg>

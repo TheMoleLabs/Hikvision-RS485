@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="356" viewBox="0 0 960 356" role="img" aria-labelledby="title desc">
+<title id="title">Bench connection</title><desc id="desc">Logical wiring only — confirm manufacturer markings on the specific device</desc>
+<style>
+:root { color-scheme: light dark; }
+.bg {fill:#f5f8fa} .tile {fill:#ffffff;stroke:#b5c5d2} .ink {fill:#172e40}
+.muted {fill:#506575} .accent {fill:#087c76} .chip {fill:#e1f4ef;stroke:#74b7ab}
+.line {fill:none;stroke:#087c76;stroke-width:2.5} .arrow {fill:#087c76}
+.grid {stroke:#c4d2dc;stroke-width:1} .warning {fill:#fff1d6;stroke:#c78b27}
+@media (prefers-color-scheme: dark) {
+.bg {fill:#111b25} .tile {fill:#1b2b38;stroke:#506779} .ink {fill:#eef5f8}
+.muted {fill:#b0c4d1} .accent {fill:#73d9c7} .chip {fill:#173a35;stroke:#4aa99b}
+.line {stroke:#73d9c7} .arrow {fill:#73d9c7} .grid {stroke:#506779}
+.warning {fill:#3a3020;stroke:#c78b27}
+}
+text {font-family: system-ui, 'Segoe UI', sans-serif}
+.mono {font-family: ui-monospace,Consolas,monospace}
+</style><defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L7 3 L0 6Z" class="arrow"/></marker></defs>
+<rect x="0" y="0" width="960" height="356" rx="14" class="bg"/>
+<text x="32" y="31" class="accent" font-size="12" font-weight="700" text-anchor="start">THEMOLELABS / READER RESEARCH</text>
+<text x="32" y="64" class="ink" font-size="27" font-weight="700" text-anchor="start">Bench connection</text>
+<text x="32" y="88" class="muted" font-size="15" font-weight="400" text-anchor="start">Logical wiring only — confirm manufacturer markings on the specific device</text>
+<rect x="32" y="128" width="230" height="80" rx="10" class="tile"/><text x="147.0" y="158" class="ink" font-size="18" font-weight="650" text-anchor="middle">USB–RS485</text><text x="147.0" y="182" class="muted" font-size="14" font-weight="400" text-anchor="middle">Host interface</text><rect x="697" y="128" width="230" height="80" rx="10" class="tile"/><text x="812.0" y="158" class="ink" font-size="18" font-weight="650" text-anchor="middle">Reader</text><text x="812.0" y="182" class="muted" font-size="14" font-weight="400" text-anchor="middle">Verify label and polarity</text><path d="M262 143 H697" class="line"/><rect x="405" y="131" width="150" height="23" rx="4" class="bg"/><text x="480" y="147" class="ink" font-size="13" font-weight="600" text-anchor="middle">Differential A</text><path d="M262 165 H697" class="line"/><rect x="405" y="153" width="150" height="23" rx="4" class="bg"/><text x="480" y="169" class="ink" font-size="13" font-weight="600" text-anchor="middle">Differential B</text><path d="M262 187 H697" class="line"/><rect x="405" y="175" width="150" height="23" rx="4" class="bg"/><text x="480" y="191" class="ink" font-size="13" font-weight="600" text-anchor="middle">Signal reference</text><rect x="697" y="247" width="230" height="70" rx="10" class="chip"/><text x="812.0" y="277" class="ink" font-size="18" font-weight="650" text-anchor="middle">Rated DC supply</text><text x="812.0" y="301" class="muted" font-size="14" font-weight="400" text-anchor="middle">Separate power source</text><path d="M812 247 V208" class="line" marker-end="url(#arrow)"/><text x="32" y="245" class="accent" font-size="18" font-weight="650" text-anchor="start">One reader first</text><text x="32" y="270" class="muted" font-size="15" font-weight="400" text-anchor="start">Check termination and DIP settings</text>
+<text x="32" y="337" class="muted" font-size="12" font-weight="500" text-anchor="start">Build. Test. Refine.</text>
+</svg>

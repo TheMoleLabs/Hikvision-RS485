@@ -1,0 +1,17 @@
+[
+  {
+    "label": "dummy RFID",
+    "origin": "synthetic",
+    "frame": "42050100900200E7180116010005010A303030303030303034320001010700000003936E"
+  },
+  {
+    "label": "dummy PIN",
+    "origin": "synthetic",
+    "frame": "42050100900200ED12011001000502043032343600010107000000032F79"
+  },
+  {
+    "label": "dummy keypad separator",
+    "origin": "synthetic",
+    "frame": "42050100900200EC130111010005020531323A33340001010700000003B1DF"
+  }
+]
